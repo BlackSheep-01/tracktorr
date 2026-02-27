@@ -7,6 +7,7 @@ A project management app built with PHP and MySQL where users can manage project
 
 
 ## ✅ Features
+- Login credentials~ username : rahim@gmail.com, pasword: rahim123
 - Each project is compartmentalised into multiple small tasks.
 - Project attributes: due date, searching, sorting, CRUD.
 - Task attributes: timestamp, priority filter, status filter, CRUD.
